@@ -311,3 +311,7 @@ CREATE INDEX idx_product_type ON product(product_type);
 ---
 
 *本笔记为阿里云天池 SQL 训练营学习打卡内容。*
+
+## License
+
+MIT — see [LICENSE](LICENSE).
