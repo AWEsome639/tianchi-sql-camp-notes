@@ -1,0 +1,8 @@
+# Notes repo (Markdown). Do not ignore *.md / *.sql -- those are the content.
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*~
+*.swp
