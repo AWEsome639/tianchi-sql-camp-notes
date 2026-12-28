@@ -314,6 +314,17 @@ CREATE INDEX idx_product_type ON product(product_type);
 
 ---
 
+## 十二天，收成一份笔记
+
+<p align="center">
+  <img src="https://aka.doubaocdn.com/s/ANxJAVwBLj" width="100%" alt="几层薄的半透明片向右收束成一条被薄荷绿照亮的长条">
+</p>
+
+每天一条打卡，最后压成这一份：前面按 Task 顺序排语法，最后只留五条真会踩的坑。
+复习时不建议从头读——先看上面那五条，再回对应 Task 查具体写法，这样十二天压出来的东西三分钟就能走一遍。
+
+---
+
 *本笔记为阿里云天池 SQL 训练营学习打卡内容。*
 
 ## License
