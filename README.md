@@ -1,5 +1,9 @@
 # 天池 SQL 训练营 · 学习笔记
 
+<p align="center">
+  <img src="https://aka.doubaocdn.com/s/bOjJHRM4od" width="100%" alt="几层等轴测细线表格叠放，一行被光带切开">
+</p>
+
 > 阿里云天池「龙珠计划」SQL 训练营学习打卡
 > 12 天 / 24 小时 / 6 个任务，从 MySQL 基础到进阶操作
 
